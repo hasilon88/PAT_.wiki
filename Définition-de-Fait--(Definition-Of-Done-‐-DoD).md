@@ -7,7 +7,7 @@ La "Definition of Done" (DoD), ou Définition de Fait, est un ensemble de critè
 Chaque fonctionnalité doit remplir le besoin pour lequel elle a été incluse au projet.
 
 2. **Le code doit être approuvé par au moins 50% de l'équipe**
-Dans le cas des Sharp-Coders, 2 personnes sur 4 doivent avoir justifié le code comme acceptable.  Les standards de code de l'équipe doivent être respectés. (voir la rubrique à cet effet)
+Dans le cas des Sharp-Coders, 2 personnes sur 4 doivent avoir justifié le code comme acceptable.  Les standards de code de l'équipe doivent être respectés.
 
 3. **Exempt de bugs**
 La fonctionnalité considérée comme "done" doit être libre de tout bug.  Les warnings sont acceptés.
